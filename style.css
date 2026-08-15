@@ -1,0 +1,110 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 20px;
+
+    font-family: Arial, sans-serif;
+
+    background-color: #f2f2f2;
+    color: #222;
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Vùng hiển thị ảnh lớn */
+#image {
+    width: 100%;
+    height: 400px;
+
+    margin-bottom: 25px;
+
+    background-color: white;
+    background-image: url("");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    border: 3px solid #333;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 20px;
+
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Khu vực 6 ảnh */
+.gallery {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+/* Các ảnh nhỏ */
+.gallery img {
+    width: 100%;
+    height: 200px;
+
+    object-fit: cover;
+
+    border: 3px solid white;
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: transform 0.2s ease,
+                opacity 0.2s ease;
+}
+
+/* Hiệu ứng khi đưa chuột lên ảnh */
+.gallery img:hover {
+    transform: scale(1.03);
+    opacity: 0.85;
+}
+
+/* Màn hình nhỏ */
+@media (max-width: 800px) {
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #image {
+        height: 350px;
+    }
+}
+
+/* Điện thoại */
+@media (max-width: 500px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    #image {
+        height: 300px;
+        font-size: 20px;
+    }
+}

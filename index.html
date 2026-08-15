@@ -1,0 +1,69 @@
+    <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interactive Photo Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main>
+
+        <h1>Interactive Photo Gallery</h1>
+
+        <div id="image">
+            Hover over an image below to display here.
+        </div>
+
+        <div class="gallery">
+
+            <img
+                src="images/image1.jpg"
+                alt="A beautiful mountain landscape"
+                onmouseover="upDate(this)"
+                onmouseleave="unDo()">
+
+            <img
+                src="images/image2.jpg"
+                alt="A peaceful green forest"
+                onmouseover="upDate(this)"
+                onmouseleave="unDo()">
+
+            <img
+                src="images/image3.jpg"
+                alt="A beautiful beach beside the blue ocean"
+                onmouseover="upDate(this)"
+                onmouseleave="unDo()">
+
+            <img
+                src="images/image4.jpg"
+                alt="A waterfall surrounded by green trees"
+                onmouseover="upDate(this)"
+                onmouseleave="unDo()">
+
+            <img
+                src="images/image5.jpg"
+                alt="A calm lake surrounded by mountains"
+                onmouseover="upDate(this)"
+                onmouseleave="unDo()">
+
+            <img
+                src="images/image6.jpg"
+                alt="A colorful sunset over the ocean"
+                onmouseover="upDate(this)"
+                onmouseleave="unDo()">
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
